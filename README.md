@@ -7,3 +7,5 @@
 ### [A-Star](AStar.md)
 
 ### [sha-256](sha-256.md)
+
+### [Aho-Corasick](Aho-Corasick.md)
