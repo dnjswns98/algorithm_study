@@ -23,7 +23,7 @@
 
 ### 적용 서비스 개발 개요
 
-[소스코드 확인](/dijkstra/Dijkstra.java)
+✅[소스코드 확인](/dijkstra/Dijkstra.java)
 
 ```
 static void runDijkstra(int start, Mode mode) {

@@ -30,7 +30,7 @@ A\*는 다익스트라 알고리즘과 휴리스틱을 결합한 방식으로
 
 ### 코드
 
-[소스코드](/a_star/AStar.java)
+✅[소스코드](/a_star/AStar.java)
 
 ```
 static List<String> aStar(String start, String goal) {
