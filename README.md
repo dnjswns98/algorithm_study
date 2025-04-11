@@ -6,6 +6,8 @@
 
 ### [A-Star](AStar.md)
 
+### [TSP](TSP.md)
+
 ### [sha-256](sha-256.md)
 
 ### [Aho-Corasick](Aho-Corasick.md)
