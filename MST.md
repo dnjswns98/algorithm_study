@@ -69,7 +69,7 @@ while (!pq.isEmpty()) {
 
 ### 코드
 
-[소스코드](/dijkstra/)
+[소스코드](/MST/)
 
 실행결과
 
